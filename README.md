@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/aidx-lab-logo.png" alt="AIDX Lab logo" width="420">
+  <img src="./logo.svg" alt="AIDX Lab logo" width="420">
 </p>
 
 <h3 align="center">AI for Decision Excellence (AIDX) Lab</h3>
